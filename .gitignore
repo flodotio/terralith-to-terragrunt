@@ -1,0 +1,5 @@
+node_modules
+planfile
+.terraform
+.terragrunt-cache
+.terragrunt-stack
